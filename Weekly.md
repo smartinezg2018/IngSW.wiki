@@ -8,3 +8,6 @@
 
 # Semana 7 (22/08/2025)
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e7bd7560-50cc-451a-8332-be54f6075afd" />
+- revisar el avance general del proyecto
+- repartir trabajos que quedaron pendientes
