@@ -4,6 +4,7 @@
 
 - Realizamos la priorización de requisitos
 - Repartimos la realizacion de estos mismos requisitos
+- empezamos con la planeacion de la arquitectura general del proyecto
 
 # Semana 7 (22/08/2025)
 
